@@ -1,5 +1,7 @@
 
 # Smart Task Planner
+
+
 ## Abstract
 The Smart Task Planner is a full-stack, intelligent project management application designed to bridge the gap between high-level goal setting and actionable project execution. By integrating a powerful Large Language Model (LLM) via the Groq API, the application automates the initial, often time-consuming, phase of project planning. It takes a user's goal as input and generates a comprehensive, structured project plan, complete with a task breakdown, priorities, and dependencies.
 
